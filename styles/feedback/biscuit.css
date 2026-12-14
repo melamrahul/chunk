@@ -335,3 +335,55 @@ svg.bq-pup *{transform-box:view-box}
 .bq-mv-wake .bq-mouth{animation:bq-wk-mh 3.4s}.bq-mv-wake .bq-yawn{animation:bq-wk-y 3.4s}
 @keyframes bq-wk-mh{0%,30%,70%,100%{opacity:1}34%,64%{opacity:0}}
 @keyframes bq-wk-y{0%,30%{opacity:0;transform:scale(.3)}40%,60%{opacity:1;transform:none}68%,100%{opacity:0;transform:scale(.3)}}
+/* RUVS floating Feedback launcher */
+body .ssy-fb-fab {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 100000;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 52px;
+    margin: 0;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 999px;
+    background: #007fff;
+    color: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+    overflow: visible;
+    box-shadow: 0 8px 24px rgba(0, 70, 150, .25);
+    -webkit-tap-highlight-color: transparent;
+}
+
+body .ssy-fb-fab > svg:not(.bq-pup) {
+    display: block;
+    width: 20px;
+    height: 20px;
+    flex: none;
+}
+
+body .ssy-fb-fab:hover {
+    background: #006ee0;
+    color: #fff;
+}
+
+body .ssy-fb-fab:focus-visible {
+    outline: 3px solid rgba(0, 127, 255, .35);
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    body .ssy-fb-fab {
+        right: 16px;
+        bottom: 18px;
+        min-height: 50px;
+        padding: 0 17px;
+    }
+}
